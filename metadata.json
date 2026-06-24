@@ -1,0 +1,6 @@
+{
+  "name": "Studio Digital",
+  "description": "Criação de sites e landing pages de alta conversão",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
